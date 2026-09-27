@@ -26,7 +26,7 @@ The objective of this project is to answer questions such as:
 
 ## 📂 Dataset
 
-**Source:** [ChatGPT Reviews Dataset](https://docs.google.com/spreadsheets/d/1JfYyJdQvZ0QwJqV8L3c0sZQW6y8jVq0Q/edit)
+**Source:** [ChatGPT Reviews Dataset]
 
 **Dataset size:** ~196K reviews
 
